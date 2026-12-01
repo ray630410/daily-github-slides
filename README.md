@@ -20,6 +20,7 @@ Each release's Source code archives are added automatically by GitHub and contai
 
 | 日期 Date | 專案 Project | GitHub | YouTube | 下載 Download |
 |---|---|---|---|---|
+| 2026-12-01 | Cursor 外掛｜把團隊流程裝進外掛 | [cursor/plugins](https://github.com/cursor/plugins) | — / — | [2026-12-01_CursorPlugins](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-01_CursorPlugins) |
 | 2026-11-30 | OpenSRE｜建置失敗，從哪查？ | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | — / — | [2026-11-30_OpenSRE](https://github.com/ray630410/daily-github-slides/releases/tag/2026-11-30_OpenSRE) |
 | 2026-11-27 | Ghost Downloader 3｜大檔案如何續傳？ | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | — / — | [2026-11-27_GhostDownloader3](https://github.com/ray630410/daily-github-slides/releases/tag/2026-11-27_GhostDownloader3) |
 | 2026-11-26 | AFFiNE｜筆記與白板 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | [中文](https://youtu.be/0FBS1g9klEA) / [English](https://youtu.be/gXlH-Zvli8M) | [2026-11-26_AFFiNE](https://github.com/ray630410/daily-github-slides/releases/tag/2026-11-26_AFFiNE) |
