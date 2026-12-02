@@ -20,6 +20,7 @@ Each release's Source code archives are added automatically by GitHub and contai
 
 | 日期 Date | 專案 Project | GitHub | YouTube | 下載 Download |
 |---|---|---|---|---|
+| 2026-12-02 | Claude-BugHunter｜把安全發現寫成修補單 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | — / — | [2026-12-02_ClaudeBugHunter](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-02_ClaudeBugHunter) |
 | 2026-12-01 | App Store Compliance｜送審前先查什麼？ | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | — / — | [2026-12-01_AppStoreCompliance](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-01_AppStoreCompliance) |
 | 2026-12-01 | Cursor 外掛｜把團隊流程裝進外掛 | [cursor/plugins](https://github.com/cursor/plugins) | — / — | [2026-12-01_CursorPlugins](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-01_CursorPlugins) |
 | 2026-11-30 | OpenSRE｜建置失敗，從哪查？ | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | — / — | [2026-11-30_OpenSRE](https://github.com/ray630410/daily-github-slides/releases/tag/2026-11-30_OpenSRE) |
