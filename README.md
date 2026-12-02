@@ -40,3 +40,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-02 | Modern Web Guidance｜先查指南，再寫網頁 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | — / — | [2026-12-02_ModernWebGuidance](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-02_ModernWebGuidance) |
 | 2026-12-03 | Univer｜把試算表放進你的產品 | [dream-num/univer](https://github.com/dream-num/univer) | — / — | [2026-12-03_Univer](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Univer) |
 | 2026-12-03 | AG-UI｜讓介面顯示代理的工作進度 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | — / — | [2026-12-03_AGUI](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_AGUI) |
+| 2026-12-03 | Nod｜會前先整理，寄出由你決定 | [n8n-io/nod](https://github.com/n8n-io/nod) | — / — | [2026-12-03_Nod](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Nod) |
