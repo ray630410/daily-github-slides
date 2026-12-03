@@ -47,3 +47,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-03 | Astryx｜讓介面元件共用一套主題 | [meta/astryx](https://github.com/meta/astryx) | — / — | [2026-12-03_Astryx](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Astryx) |
 | 2026-12-03 | ffmpeg-skill｜把橫片剪成直式短片 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | — / — | [2026-12-03_FFmpegSkill](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_FFmpegSkill) |
 | 2026-12-03 | Sure｜把家庭帳目放進同一張表 | [we-promise/sure](https://github.com/we-promise/sure) | — / — | [2026-12-03_Sure](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Sure) |
+| 2026-12-03 | Hallmark｜讓預約頁先把預約做好 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | — / — | [2026-12-03_Hallmark](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Hallmark) |
