@@ -55,3 +55,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-03 | Claude SEO｜商品頁要從哪裡查起？ | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | — / — | [2026-12-03_ClaudeSEO](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_ClaudeSEO) |
 | 2026-12-03 | Claude-Mem｜隔天接續代理的工作 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | — / — | [2026-12-03_ClaudeMem](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_ClaudeMem) |
 | 2026-12-03 | OpenMausBot / 把不同助理放進同一個聊天介面 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | — / — | [2026-12-03_OpenMausBot](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_OpenMausBot) |
+| 2026-12-04 | Magpie / 把模型接到同一處 | [yetone/magpie](https://github.com/yetone/magpie) | — / — | [2026-12-04_Magpie](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-04_Magpie) |
