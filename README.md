@@ -49,3 +49,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-03 | Sure｜把家庭帳目放進同一張表 | [we-promise/sure](https://github.com/we-promise/sure) | — / — | [2026-12-03_Sure](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Sure) |
 | 2026-12-03 | Hallmark｜讓預約頁先把預約做好 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | — / — | [2026-12-03_Hallmark](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Hallmark) |
 | 2026-12-03 | DeepTutor｜用自己的教材問答與練習 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | — / — | [2026-12-03_DeepTutor](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_DeepTutor) |
+| 2026-12-03 | HyperFrames｜把網頁版面做成影片 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | — / — | [2026-12-03_HyperFrames](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_HyperFrames) |
