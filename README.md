@@ -50,3 +50,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-03 | Hallmark｜讓預約頁先把預約做好 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | — / — | [2026-12-03_Hallmark](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Hallmark) |
 | 2026-12-03 | DeepTutor｜用自己的教材問答與練習 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | — / — | [2026-12-03_DeepTutor](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_DeepTutor) |
 | 2026-12-03 | HyperFrames｜把網頁版面做成影片 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | — / — | [2026-12-03_HyperFrames](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_HyperFrames) |
+| 2026-12-03 | T3 Code｜離開桌機也能接續程式工作 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | — / — | [2026-12-03_T3Code](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_T3Code) |
