@@ -52,3 +52,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-03 | HyperFrames｜把網頁版面做成影片 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | — / — | [2026-12-03_HyperFrames](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_HyperFrames) |
 | 2026-12-03 | T3 Code｜離開桌機也能接續程式工作 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | — / — | [2026-12-03_T3Code](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_T3Code) |
 | 2026-12-03 | Impeccable｜把結帳表單的問題說清楚 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | — / — | [2026-12-03_Impeccable](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_Impeccable) |
+| 2026-12-03 | Claude SEO｜商品頁要從哪裡查起？ | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | — / — | [2026-12-03_ClaudeSEO](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-03_ClaudeSEO) |
