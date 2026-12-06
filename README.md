@@ -20,6 +20,7 @@ Each release's Source code archives are added automatically by GitHub and contai
 
 | 日期 Date | 專案 Project | GitHub | YouTube | 下載 Download |
 |---|---|---|---|---|
+| 2026-12-06 | Infisical / 在同一處管理憑證 | [Infisical/infisical](https://github.com/Infisical/infisical) | — / — | [2026-12-06_Infisical](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-06_Infisical) |
 | 2026-12-05 | llama.cpp / ????????? | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | — / — | [2026-12-05_LlamaCpp](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-05_LlamaCpp) |
 | 2026-12-02 | Claude-BugHunter｜把安全發現寫成修補單 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | — / — | [2026-12-02_ClaudeBugHunter](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-02_ClaudeBugHunter) |
 | 2026-12-01 | App Store Compliance｜送審前先查什麼？ | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | — / — | [2026-12-01_AppStoreCompliance](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-01_AppStoreCompliance) |
