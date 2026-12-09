@@ -20,6 +20,7 @@ Each release's Source code archives are added automatically by GitHub and contai
 
 | 日期 Date | 專案 Project | GitHub | YouTube | 下載 Download |
 |---|---|---|---|---|
+| 2026-12-09 | Prettier / 讓團隊共用程式排版 | [prettier/prettier](https://github.com/prettier/prettier) | — / — | [2026-12-09_Prettier](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-09_Prettier) |
 | 2026-12-08 | ICM Architect / 用資料夾安排助理工作 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | — / — | [2026-12-08_ICMArchitect](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-08_ICMArchitect) |
 | 2026-12-07 | Bitcoin Core / 節點怎麼驗證資料？ | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | — / — | [2026-12-07_BitcoinCore](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-07_BitcoinCore) |
 | 2026-12-06 | Infisical / 在同一處管理憑證 | [Infisical/infisical](https://github.com/Infisical/infisical) | — / — | [2026-12-06_Infisical](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-06_Infisical) |
