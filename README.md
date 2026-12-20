@@ -74,3 +74,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-15 | Matt Pocock Skills / 先把需求問清楚 | [mattpocock/skills](https://github.com/mattpocock/skills) | [中文](https://youtu.be/5evMU67HwzM) / [English](https://youtu.be/TZfnIY0MACw) | [2026-12-15_PocockSkills](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-15_PocockSkills) |
 | 2026-12-18 | PHP / 網頁背後怎麼處理資料 | [php/php-src](https://github.com/php/php-src) | — / — | [2026-12-18_PHP](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-18_PHP) |
 | 2026-12-19 | Immich / 把照片放進自己的相簿庫 | [immich-app/immich](https://github.com/immich-app/immich) | — / — | [2026-12-19_Immich](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-19_Immich) |
+| 2026-12-20 | GNM / 讓虛擬角色跟著臉部動作 | [google/GNM](https://github.com/google/GNM) | — / — | [2026-12-20_GNM](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-20_GNM) |
