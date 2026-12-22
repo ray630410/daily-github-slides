@@ -76,3 +76,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-19 | Immich / 把照片放進自己的相簿庫 | [immich-app/immich](https://github.com/immich-app/immich) | [中文](https://youtu.be/9cusx2Jv_3w) / [English](https://youtu.be/fsasJYuIztg) | [2026-12-19_Immich](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-19_Immich) |
 | 2026-12-20 | GNM / 讓虛擬角色跟著臉部動作 | [google/GNM](https://github.com/google/GNM) | — / — | [2026-12-20_GNM](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-20_GNM) |
 | 2026-12-21 | 3FS / 讓 AI 叢集共用高速儲存 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | — / — | [2026-12-21_3FS](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-21_3FS) |
+| 2026-12-22 | Bootstrap / 一份網頁適應不同螢幕 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | — / — | [2026-12-22_Bootstrap](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-22_Bootstrap) |
