@@ -77,3 +77,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-20 | GNM / 讓虛擬角色跟著臉部動作 | [google/GNM](https://github.com/google/GNM) | [中文](https://youtu.be/HRAIIqdMypo) / [English](https://youtu.be/NbvJjQQAqQo) | [2026-12-20_GNM](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-20_GNM) |
 | 2026-12-21 | 3FS / 讓 AI 叢集共用高速儲存 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | — / — | [2026-12-21_3FS](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-21_3FS) |
 | 2026-12-22 | Bootstrap / 一份網頁適應不同螢幕 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | — / — | [2026-12-22_Bootstrap](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-22_Bootstrap) |
+| 2026-12-23 | NOCA / 讓 AI 在獨立電腦環境操作 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | — / — | [2026-12-23_NOCA](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-23_NOCA) |
