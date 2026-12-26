@@ -80,3 +80,4 @@ Each release's Source code archives are added automatically by GitHub and contai
 | 2026-12-23 | NOCA / 讓 AI 在獨立電腦環境操作 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | [中文](https://youtu.be/wdMxMlwfoYw) / [English](https://youtu.be/9dGrfY_3AIQ) | [2026-12-23_NOCA](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-23_NOCA) |
 | 2026-12-24 | Monty / 在沙箱裡執行 AI 生成的 Python | [pydantic/monty](https://github.com/pydantic/monty) | — / — | [2026-12-24_Monty](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-24_Monty) |
 | 2026-12-25 | MLflow / 把模型訓練記下來 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | — / — | [2026-12-25_MLflow](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-25_MLflow) |
+| 2026-12-26 | OR-Tools / 怎麼分配配送路線 | [google/or-tools](https://github.com/google/or-tools) | — / — | [2026-12-26_ORTools](https://github.com/ray630410/daily-github-slides/releases/tag/2026-12-26_ORTools) |
